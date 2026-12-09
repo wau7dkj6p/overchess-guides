@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101923">
+  <meta name="description" content="В OVERCHESS нет единого списка эффектов с иконками и общим таймером. Есть отдельные таймеры, предметы, отметки на фигурах и состояния, которые меняют ход">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Статусы, эффекты и состояния OVERCHESS">
+  <meta property="og:description" content="В OVERCHESS нет единого списка эффектов с иконками и общим таймером. Есть отдельные таймеры, предметы, отметки на фигурах и состояния, которые меняют ход">
+  <title>Статусы, эффекты и состояния OVERCHESS — OVERCHESS</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <!-- SEO: structured data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Статусы, эффекты и состояния OVERCHESS",
+  "description": "В OVERCHESS нет единого списка эффектов с иконками и общим таймером. Есть отдельные таймеры, предметы, отметки на фигурах и состояния, которые меняют ход",
+  "inLanguage": "ru",
+  "mainEntityOfPage": "https://wau7dkj6p.github.io/overchess-guides/12_status_effects.html",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Руководства OVERCHESS",
+    "url": "https://wau7dkj6p.github.io/overchess-guides/"
+  }
+}
+  </script>
+  <link rel="canonical" href="https://wau7dkj6p.github.io/overchess-guides/12_status_effects.html">
+</head>
+<body class="guide-page">
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="OVERCHESS — все руководства">
+        <span class="brand-mark">O</span><span>OVERCHESS</span>
+      </a>
+      <a class="all-guides-link" href="index.html"><span aria-hidden="true">←</span> Все руководства</a>
+      <span class="page-count">Руководство 09 / 19</span>
+    </header>
+    <section class="hero">
+      <p class="eyebrow">Путеводитель по игре · 09 из 19</p>
+      <h1>Статусы, эффекты и состояния OVERCHESS</h1>
+      <div class="hero-lead"><p>В OVERCHESS нет единого списка эффектов с иконками и общим таймером. Есть отдельные таймеры, предметы, отметки на фигурах и состояния, которые меняют ход забега. Ниже — эффекты, которые можно проверить в игре: что включается, сколько длится и как снимается.</p></div>
+    </section>
+    <div class="content-layout">
+      <main class="article" id="main-content">
+        <section class="guide-section" id="section-01"><h2>Чего в игре нет</h2><div class="section-body"><div aria-label="Таблица; прокручивайте по горизонтали" class="table-scroll" role="region"><table>
+<thead>
+<tr>
+<th style="text-align:left">Ожидание</th>
+<th style="text-align:left">Что есть в игре</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">Очки здоровья, мана, выносливость</td>
+<td style="text-align:left">Здоровье — жизненные органы: сердце, мозги, почки</td>
+</tr>
+<tr>
+<td style="text-align:left">Броня и щит у фигуры</td>
+<td style="text-align:left">Артефакт «Камень защиты», броня кота, щит в мини-игре</td>
+</tr>
+<tr>
+<td style="text-align:left">Сила, опыт, уровни</td>
+<td style="text-align:left">Сила зависит от качества предметов; уровни есть только у зависимостей и мини-игр</td>
+</tr>
+<tr>
+<td style="text-align:left">Удача как отдельная шкала</td>
+<td style="text-align:left">Удача складывается из артефактов</td>
+</tr>
+<tr>
+<td style="text-align:left">Список усилений и ослаблений</td>
+<td style="text-align:left">Отдельные таймеры, предметы и отметки</td>
+</tr>
+</tbody>
+</table></div>
+<p>Состояние здесь выражается через процесс, таймер или предмет. Строки в списке под иконкой для этого нет.</p>
+</div></section><section class="guide-section" id="section-02"><h2>Где хранятся состояния</h2><div class="section-body"><p><strong>Уровень фигуры.</strong> У каждой фигуры есть отметки: неуязвимость, управляемость, пропуск хода, первый ход, активность поведения. Неуязвимость закрывает только обычные атаки. От прямого убийства спасает особый статус, но и он не работает при тихом уходе и уходе за край доски.</p>
+<p><strong>Уровень органов.</strong> Полоски здоровья нет. Есть пазы с сердцами и мозгами, у каждого своя прочность. Удар по сердцу отнимает пятую часть прочности, удар по мозгу — четыре единицы. Еда восстанавливает прочность на единицу за шаг. Когда органов не осталось, включается таймер, и чем больше органов не хватает, тем быстрее он тикает.</p>
+<p><strong>Уровень таймеров.</strong> У большинства процессов есть длительность, остаток, скорость и включённое состояние. Мир может замедляться, а во время сценок таймеры замирают.</p>
+<blockquote>
+<p>Яд — главный приоритет. Пока отравление активно, остальные таймеры не стартуют, а уже идущие зависимости и таймер органов выключаются. Сначала лечитесь, потом разбирайтесь с остальным.</p>
+</blockquote>
+</div><div class="figure-grid" aria-label="Иллюстрации к разделу"><figure class="media-card"><a class="media-link" href="images/12_status_effects/effect_hirurgiya.png" target="_blank" rel="noopener" aria-label="Открыть изображение: Эффект «Хирургия»"><img src="images/12_status_effects/effect_hirurgiya.png" alt="Эффект «Хирургия»" loading="lazy" decoding="async" width="128" height="128"></a><figcaption>Иконка состояния «Хирургия».</figcaption></figure></div></section><section class="guide-section" id="section-03"><h2>Главные состояния</h2><div class="section-body"><div aria-label="Таблица; прокручивайте по горизонтали" class="table-scroll" role="region"><table>
+<thead>
+<tr>
+<th style="text-align:left">Состояние</th>
+<th style="text-align:left">Что делает</th>
+<th style="text-align:left">Как включается</th>
+<th style="text-align:left">Чем заканчивается</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">Отравление</td>
+<td style="text-align:left">Таймер на 300 секунд, ускоряется силой яда; последние 30 секунд мигает</td>
+<td style="text-align:left">Укус, артефакт «Яд», шприц</td>
+<td style="text-align:left">Смерть от отказа органа; снимают «Антидот»</td>
+</tr>
+<tr>
+<td style="text-align:left">Алкоголизм</td>
+<td style="text-align:left">Пьяные шаги и график опьянения</td>
+<td style="text-align:left">Пиво в рационе, очки на мозге</td>
+<td style="text-align:left">Бар или снятие одного очка зависимости</td>
+</tr>
+<tr>
+<td style="text-align:left">Лудомания</td>
+<td style="text-align:left">Монеты тикают, финал красный, игрок уходит в казино-мир</td>
+<td style="text-align:left">Очки азарта на мозге</td>
+<td style="text-align:left">Переход в лудилище</td>
+</tr>
+<tr>
+<td style="text-align:left">Горение</td>
+<td style="text-align:left">Фишка горит, пока стоит в огне; два хода в огне — смерть</td>
+<td style="text-align:left">Коктейль, печь, горящее поле</td>
+<td style="text-align:left">Огнетушитель</td>
+</tr>
+<tr>
+<td style="text-align:left">Червь</td>
+<td style="text-align:left">Превращение, отсчёт до разрыва</td>
+<td style="text-align:left">Укус червяка</td>
+<td style="text-align:left">Разрыв</td>
+</tr>
+<tr>
+<td style="text-align:left">Долг</td>
+<td style="text-align:left">Коллекционеры приходят волнами; заём 1000</td>
+<td style="text-align:left">Кредит</td>
+<td style="text-align:left">Погашение или схватка с банком</td>
+</tr>
+<tr>
+<td style="text-align:left">Болото</td>
+<td style="text-align:left">Утопление за пять секунд</td>
+<td style="text-align:left">Болотная клетка</td>
+<td style="text-align:left">Фишка утопает</td>
+</tr>
+<tr>
+<td style="text-align:left">Заточение</td>
+<td style="text-align:left">Отруб, счёт 180 секунд</td>
+<td style="text-align:left">Особые комнаты</td>
+<td style="text-align:left">Возвращение</td>
+</tr>
+<tr>
+<td style="text-align:left">Адреналин</td>
+<td style="text-align:left">Запас на 10 секунд, тратится при движении</td>
+<td style="text-align:left">Укол</td>
+<td style="text-align:left">Смерть, если запас кончился</td>
+</tr>
+<tr>
+<td style="text-align:left">Нет органов</td>
+<td style="text-align:left">Скорость равна числу отсутствующих органов</td>
+<td style="text-align:left">Потеря сердца или мозгов</td>
+<td style="text-align:left">Смерть по таймауту</td>
+</tr>
+<tr>
+<td style="text-align:left">Кофе</td>
+<td style="text-align:left">Случайный эффект на 20 ходов</td>
+<td style="text-align:left">Выпитая чашка</td>
+<td style="text-align:left">В том числе отмена уже полученного эффекта</td>
+</tr>
+</tbody>
+</table></div>
+</div></section><section class="guide-section" id="section-04"><h2>Огонь</h2><div class="section-body"><details class="spoiler"><summary>Спойлер</summary><div class="spoiler-body"><strong>Огонь считает ходы.</strong> Клетки пламени убавляются каждый ваш ход, а вдвое быстрее, если мокро. Горят цветы и деревья, огонь перекидывается на соседние клетки. Сгоревшая фишка оставляет прах, который можно обыскать.</div></details>
+<p>Огнетушитель тушит поле и сбивает фигуру на клетку назад. Приём работает против врагов; им же можно выгнать и себя. Постоять в пламени два хода — смерть, броня не поможет.</p>
+</div></section><section class="guide-section" id="section-05"><h2>Заморозка: четыре значения</h2><div class="section-body"><p>Слово «заморозить» здесь встречается в четырёх смыслах, и лучше их не путать.</p>
+<ol>
+<li><strong>Таймеры.</strong> Во время сценки они замирают; причин может быть несколько, и каждая снимается отдельно. Для зависимостей и долга есть особое правило: они перемещают вас в свои миры.</li>
+<li><strong>Игрок во льду.</strong> Ледяная пешка перехватывает шаги, а сон на органы накладывает на них особый статус. Выбраться можно шестью рывками.</li>
+<li><strong>Фишка в земле.</strong> Когда она уходит в землю или поднимается, её отметки временно сохраняются, а потом возвращаются.</li>
+<li><strong>Пауза и скорость мира.</strong> Это разные вещи: пауза не даёт таймерам тикать, а замедление растягивает время.</li>
+</ol>
+</div></section><section class="guide-section" id="section-06"><h2>Проклятия и превращения</h2><div class="section-body"><p>Превращение в кота меняет и внешний вид, и правила забега: оно уводит в Вечный лес и даёт отдельные шкалы сытости, здоровья, брони и неуязвимости. Кот умеет есть, драться и перехватывать смерть. Одной кнопкой режим не сбросить: выключается только механизм, а след остаётся.</p>
+<p>Псы работают похоже: обращение меняет статус фигуры, сброс возвращает мир. Кофе действует иначе — 20 ходов случайного эффекта, и один из вариантов отменяет уже полученный эффект.</p>
+<details class="spoiler"><summary>Спойлер</summary><div class="spoiler-body"><strong>Перехваты смерти.</strong> За вашу жизнь борются статус неуязвимости, артефакты, каменное сердце, вторая жизнь псов, сон сновидца, заточение, помощь удачи и броня кота. Труп остаётся не всегда: после жестокой смерти, зависимости или отказа органа — да; после тихого ухода, пожара или катаклизма — нет.</div></details>
+</div><div class="figure-grid" aria-label="Иллюстрации к разделу"><figure class="media-card"><a class="media-link" href="images/12_status_effects/effect_aura_bossa.png" target="_blank" rel="noopener" aria-label="Открыть изображение: Аура босса"><img src="images/12_status_effects/effect_aura_bossa.png" alt="Аура босса" loading="lazy" decoding="async" width="128" height="128"></a><figcaption>Иконка ауры босса.</figcaption></figure></div></section><section class="guide-section" id="section-07"><h2>Туманно и темновато</h2><div class="section-body"><p>«Туманно» и «темновато» меняют обзор, а не усиления. Игроки всё равно называют их состояниями.</p>
+<ul>
+<li><strong>«Туманно»</strong> — три уровня: нет, туман, предельный туман. Сила зависит от пройденной доли пути, болота, времени суток и особых зон. Есть «сдувание» тумана и отдельный туманный забег.</li>
+<li><strong>«Темновато»</strong> — делители обзора: ночь делит видимость на 1,5, тёмное место — на 2, а слон в темноте видит на клетку дальше.</li>
+</ul>
+</div><div class="figure-grid" aria-label="Иллюстрации к разделу"><figure class="media-card"><a class="media-link" href="images/12_status_effects/effect_tumanno.png" target="_blank" rel="noopener" aria-label="Открыть изображение: Эффект «Туманно»"><img src="images/12_status_effects/effect_tumanno.png" alt="Эффект «Туманно»" loading="lazy" decoding="async" width="128" height="128"></a><figcaption>Иконка состояния «Туманно».</figcaption></figure><figure class="media-card"><a class="media-link" href="images/12_status_effects/effect_temnovato.png" target="_blank" rel="noopener" aria-label="Открыть изображение: Эффект «Темновато»"><img src="images/12_status_effects/effect_temnovato.png" alt="Эффект «Темновато»" loading="lazy" decoding="async" width="128" height="128"></a><figcaption>Иконка состояния «Темновато».</figcaption></figure></div></section><section class="guide-section" id="section-08"><h2>Как понять, что состояние активно</h2><div class="section-body"><div aria-label="Таблица; прокручивайте по горизонтали" class="table-scroll" role="region"><table>
+<thead>
+<tr>
+<th style="text-align:left">Вопрос</th>
+<th style="text-align:left">Как проверить</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">Отравлен ли игрок</td>
+<td style="text-align:left">По таймеру яда и его остатку</td>
+</tr>
+<tr>
+<td style="text-align:left">Тикают ли зависимости</td>
+<td style="text-align:left">По включённому таймеру и остатку</td>
+</tr>
+<tr>
+<td style="text-align:left">В коте ли игрок</td>
+<td style="text-align:left">По отметке превращения</td>
+</tr>
+<tr>
+<td style="text-align:left">В черве ли игрок</td>
+<td style="text-align:left">По таймеру червя</td>
+</tr>
+<tr>
+<td style="text-align:left">Заморожены ли таймеры</td>
+<td style="text-align:left">По общей отметке заморозки</td>
+</tr>
+<tr>
+<td style="text-align:left">Есть ли туман</td>
+<td style="text-align:left">По уровню тумана</td>
+</tr>
+</tbody>
+</table></div>
+<p>Носители эффектов — обычные предметы. У предмета есть множитель и состояния; артефакты дополнительно изнашиваются. Поэтому «выдать эффект» часто значит положить нужную вещь в паз: яд, антидот, скакалка, камень защиты, червь. Сняли предмет — исчез и эффект, если только он не успел запустить таймер.</p>
+<p>У мини-игр своё здоровье и свои щиты. Не переносите эти правила на основную доску: там здоровье считается по органам.</p>
+</div></section><section class="guide-section" id="section-09"><h2>Что делать первым делом</h2><div class="section-body"><ol>
+<li>Снимите яд — он блокирует остальные таймеры.</li>
+<li>Проверьте мозги и их счётчики: азарт, алкоголь, витамин D.</li>
+<li>Проверьте жизненные органы: сердце и два больших мозга.</li>
+<li>Посмотрите, не началась ли сценка: во время неё таймеры замирают.</li>
+<li>Не меняйте состояния во время восстановления сохранения — игра блокирует такую перезапись.</li>
+</ol>
+</div></section>
+      </main>
+      <aside class="sidebar">
+        <details class="toc" open>
+          <summary>Содержание <span class="toc-caret" aria-hidden="true">⌄</span></summary>
+          <nav aria-label="Содержание руководства">
+            <ol><li><a href="#section-01"><span class="toc-number">01</span>Чего в игре нет</a></li><li><a href="#section-02"><span class="toc-number">02</span>Где хранятся состояния</a></li><li><a href="#section-03"><span class="toc-number">03</span>Главные состояния</a></li><li><a href="#section-04"><span class="toc-number">04</span>Огонь</a></li><li><a href="#section-05"><span class="toc-number">05</span>Заморозка: четыре значения</a></li><li><a href="#section-06"><span class="toc-number">06</span>Проклятия и превращения</a></li><li><a href="#section-07"><span class="toc-number">07</span>Туманно и темновато</a></li><li><a href="#section-08"><span class="toc-number">08</span>Как понять, что состояние активно</a></li><li><a href="#section-09"><span class="toc-number">09</span>Что делать первым делом</a></li></ol>
+          </nav>
+        </details>
+      </aside>
+    </div>
+    <footer class="page-footer">
+      <div class="pager"><a class="pager-link prev" href="11_inventory_organs.html"><span>Предыдущее руководство</span><strong>Инвентарь, органы и пазы OVERCHESS</strong></a><a class="pager-link next" href="09_artifacts.html"><span>Следующее руководство</span><strong>Артефакты и экипировка: труба, удача и священный пень</strong></a></div>
+      <p class="footer-note"><a href="index.html">OVERCHESS</a> · Все руководства в одном месте</p>
+    </footer>
+  </div>
+</body>
+</html>

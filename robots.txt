@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wau7dkj6p.github.io/overchess-guides/sitemap.xml
