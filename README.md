@@ -1,6 +1,6 @@
 # Руководства OVERCHESS
 
-Справочник игрока по OVERCHESS: 19 руководств на русском языке.
+Справочник игрока по OVERCHESS: 17 руководств на русском языке.
 
 **Сайт:** https://wau7dkj6p.github.io/overchess-guides/
 

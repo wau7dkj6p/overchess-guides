@@ -76,6 +76,17 @@ document.addEventListener("DOMContentLoaded", () => {
     update();
   }
 
+  document.querySelectorAll("[data-carousel]").forEach((carousel) => {
+    const track = carousel.querySelector(".carousel-track");
+    const slides = Array.from(track.children);
+    const prev = carousel.querySelector(".carousel-prev");
+    const next = carousel.querySelector(".carousel-next");
+    let index = 0;
+    const show = () => { track.style.transform = `translateX(-${index * 100}%)`; };
+    prev.addEventListener("click", () => { index = (index - 1 + slides.length) % slides.length; show(); });
+    next.addEventListener("click", () => { index = (index + 1) % slides.length; show(); });
+  });
+
   const search = document.getElementById("guide-search");
   if (search) {
     const cards = Array.from(document.querySelectorAll(".guide-card"));
