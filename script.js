@@ -84,7 +84,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const normalise = (value) => value
       .toLocaleLowerCase("ru")
-      .replaceAll("ё", "е")
+      .replaceAll("е", "е")
       .trim();
 
     search.addEventListener("input", () => {
