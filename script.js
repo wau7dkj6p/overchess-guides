@@ -31,7 +31,8 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  document.querySelectorAll(".inline-spoiler button").forEach((button) => {
+  const inlineButtons = Array.from(document.querySelectorAll(".inline-spoiler button"));
+  inlineButtons.forEach((button) => {
     button.addEventListener("click", () => {
       const content = button.nextElementSibling;
       const expanded = button.getAttribute("aria-expanded") === "true";
@@ -40,6 +41,40 @@ document.addEventListener("DOMContentLoaded", () => {
       if (content) content.hidden = expanded;
     });
   });
+
+  const spoilers = Array.from(document.querySelectorAll("details.spoiler"));
+  if (spoilers.length) {
+    const article = document.querySelector(".article");
+    const toggle = document.createElement("button");
+    toggle.type = "button";
+    toggle.className = "spoiler-toggle";
+
+    const update = () => {
+      const allOpen = spoilers.every((item) => item.open)
+        && inlineButtons.every((button) => button.getAttribute("aria-expanded") === "true");
+      toggle.textContent = allOpen
+        ? "Скрыть спойлеры"
+        : `Показать все спойлеры · ${spoilers.length + inlineButtons.length}`;
+      toggle.setAttribute("aria-pressed", String(allOpen));
+    };
+
+    toggle.addEventListener("click", () => {
+      const openAll = !spoilers.every((item) => item.open)
+        || inlineButtons.some((button) => button.getAttribute("aria-expanded") !== "true");
+      spoilers.forEach((item) => { item.open = openAll; });
+      inlineButtons.forEach((button) => {
+        button.setAttribute("aria-expanded", String(openAll));
+        button.textContent = openAll ? "Скрыть спойлер" : "Показать спойлер";
+        const content = button.nextElementSibling;
+        if (content) content.hidden = !openAll;
+      });
+      update();
+    });
+
+    spoilers.forEach((item) => item.addEventListener("toggle", update));
+    if (article) article.prepend(toggle);
+    update();
+  }
 
   const search = document.getElementById("guide-search");
   if (search) {
